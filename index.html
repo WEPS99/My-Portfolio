@@ -1,268 +1,531 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080d18">
-    <meta name="description" content="Grepil John Tabucon - Aspiring Full-Stack Developer Portfolio">
-    <title>Grepil John Tabucon | Portfolio</title>
+
+    <title>Grepil John Tabucon | Full-Stack Developer</title>
 
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
+    <!-- HEADER -->
     <header class="header">
-        <nav class="navbar container">
-            <a href="#home" class="logo">GJ<span>.</span>DEV</a>
+        <div class="container nav-container">
+            <a href="#home" class="logo">GJT<span>.</span></a>
 
-            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
                 ☰
             </button>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#uiux">UI/UX</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section class="hero container" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-                <h1>Hello, I'm <span>Grepil John Tabucon.</span></h1>
-                <h2>Aspiring Full-Stack Developer</h2>
 
-                <p class="hero-description">
-                    I build functional digital experiences through web development,
-                    software testing, and technology. I'm passionate about learning,
-                    solving problems, and creating solutions that make a difference.
-                </p>
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Explore My Work</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <div class="hero-content">
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1>
+                        Hi, I'm <span>Grepil John Tabucon</span>
+                    </h1>
+
+                    <h2>Aspiring Full-Stack Developer</h2>
+
+                    <p class="hero-description">
+                        An Information Technology graduate passionate about
+                        web development, software testing, and creating
+                        practical digital solutions. I enjoy learning new
+                        technologies and improving my technical skills.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="assets/resume.pdf"
+                           class="btn btn-outline"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View My Resume
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/WEPS99"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/grepil-john-tabucon-465355220/"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                    </div>
                 </div>
 
-                <div class="social-links">
-                    <a href="https://github.com/WEPS99" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                    <a href="https://www.linkedin.com/in/grepil-john-tabucon-465355220/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                </div>
-            </div>
+                <div class="hero-image-wrapper">
+                    <div class="image-glow"></div>
 
-            <div class="hero-image">
-                <div class="image-frame">
-                    <img src="assets/profile.png" alt="Grepil John Tabucon"
-                         onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
-                    <div class="profile-placeholder">GJ</div>
+                    <img src="assets/profile.png"
+                         alt="Profile photo of Grepil John Tabucon"
+                         class="profile-image">
+
+                    <div class="floating-card">
+                        <span class="status-dot"></span>
+                        <div>
+                            <strong>Open to Opportunities</strong>
+                            <small>Ready to learn and grow</small>
+                        </div>
+                    </div>
                 </div>
-                <div class="floating-card">💻 Developer | QA Enthusiast</div>
+
             </div>
         </section>
 
-        <section class="section container" id="about">
-            <div class="section-heading">
-                <p class="eyebrow">GET TO KNOW ME</p>
-                <h2>About <span>Me</span></h2>
-            </div>
-
-            <div class="about-content">
-                <div>
-                    <h3>Turning ideas into digital solutions.</h3>
-                    <p>
-                        I am an Information Technology graduate from Southland College
-                        with experience in web development, software quality assurance,
-                        troubleshooting, and technical support.
-                    </p>
-                    <p>
-                        Throughout my academic journey and internship, I developed
-                        practical knowledge in building web applications, testing
-                        software functionality, identifying issues, and collaborating
-                        on development projects.
-                    </p>
-                    <p>
-                        I continuously explore new technologies and improve my
-                        technical skills to grow as a developer.
-                    </p>
-                    <p>
-                        I have experience in web development, software testing, and UI/UX design, 
-                        along with skills in data encoding, document preparation, 
-                        and Microsoft Office applications.
-                    </p>                    
-                </div>
-
-
-                <div class="info-card">
-                    <p><strong>Name:</strong> Grepil John Tabucon</p>
-                    <p><strong>Degree:</strong> BS Information Technology</p>
-                    <p><strong>College:</strong> Southland College</p>
-                    <p><strong>Location:</strong> Negros Occidental, Philippines</p>
-                    <p><strong>Focus:</strong> Full-Stack Development & QA</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section section-alt" id="skills">
+        <!-- ABOUT -->
+        <section class="section section-alt" id="about">
             <div class="container">
                 <div class="section-heading">
-                    <p class="eyebrow">WHAT I WORK WITH</p>
-                    <h2>Technical <span>Skills</span></h2>
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                    <p>A little introduction about my background and interests.</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Who I Am</h3>
+
+                        <p>
+                            I am a Bachelor of Science in Information Technology
+                            graduate from Southland College with an interest in
+                            full-stack web development, software quality
+                            assurance, and technical support.
+                        </p>
+
+                        <p>
+                            Through my academic projects and internship
+                            experience, I gained practical knowledge in
+                            developing web applications, testing software
+                            functionality, identifying interface issues, and
+                            troubleshooting technical problems.
+                        </p>
+
+                        <p>
+                            I also have experience with data encoding,
+                            document preparation, and Microsoft Office
+                            applications. I am always willing to learn,
+                            improve my abilities, and take on new challenges.
+                        </p>
+                    </div>
+
+                    <div class="about-details">
+                        <div class="detail-card">
+                            <span class="detail-icon">💻</span>
+                            <div>
+                                <h4>Development</h4>
+                                <p>Building functional web applications.</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-card">
+                            <span class="detail-icon">🔍</span>
+                            <div>
+                                <h4>Quality Assurance</h4>
+                                <p>Testing functionality and identifying issues.</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-card">
+                            <span class="detail-icon">🛠️</span>
+                            <div>
+                                <h4>Technical Support</h4>
+                                <p>Computer troubleshooting and maintenance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I CAN DO</p>
+                    <h2>My <span>Skills</span></h2>
+                    <p>Technologies and practical skills I have developed.</p>
                 </div>
 
                 <div class="skills-grid">
+
                     <article class="skill-card">
+                        <div class="skill-icon">🌐</div>
                         <h3>Frontend Development</h3>
                         <p>HTML · CSS · JavaScript</p>
                     </article>
 
                     <article class="skill-card">
+                        <div class="skill-icon">⚙️</div>
                         <h3>Backend Development</h3>
                         <p>PHP · Laravel · MySQL</p>
                     </article>
 
                     <article class="skill-card">
+                        <div class="skill-icon">🔧</div>
                         <h3>Tools & Platforms</h3>
                         <p>Git · GitHub · Firebase · Figma · VS Code</p>
                     </article>
 
                     <article class="skill-card">
+                        <div class="skill-icon">🧪</div>
                         <h3>Software Quality Assurance</h3>
                         <p>Functional Testing · Bug Reporting · UI Testing</p>
                     </article>
 
                     <article class="skill-card">
+                        <div class="skill-icon">🖥️</div>
                         <h3>Hardware & Technical Support</h3>
                         <p>PC Troubleshooting · Hardware Maintenance · Software Installation</p>
                     </article>
 
                     <article class="skill-card">
+                        <div class="skill-icon">🗄️</div>
                         <h3>Database Management</h3>
                         <p>MySQL · PostgreSQL · Prisma</p>
                     </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">📊</div>
+                        <h3>Office Productivity & Data Encoding</h3>
+                        <p>
+                            Microsoft Word · Excel · PowerPoint · Data Entry
+                            · Document Formatting · Presentation Preparation
+                        </p>
+                    </article>
+
                 </div>
             </div>
         </section>
 
-        <section class="section container" id="experience">
-            <div class="section-heading">
-                <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
-                <h2>Experience & <span>Education</span></h2>
-            </div>
+        <!-- EXPERIENCE AND EDUCATION -->
+        <section class="section section-alt" id="experience">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MY BACKGROUND</p>
+                    <h2>Experience & <span>Education</span></h2>
+                    <p>My professional experience and academic background.</p>
+                </div>
 
-            <div class="timeline">
-                <article class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <p class="timeline-label">INTERNSHIP</p>
-                    <h3>Full-Stack QA Intern</h3>
-                    <h4>XULVAR | Remote</h4>
-                    <p>
-                        Worked with the Bacolod Event App development team,
-                        explored application workflows, performed functional
-                        testing, checked UI issues, and reported bugs to the
-                        frontend team.
-                    </p>
-                </article>
+                <div class="timeline">
 
-                <article class="timeline-item">
-                    <span class="timeline-dot"></span>
-                    <p class="timeline-label">EDUCATION</p>
-                    <h3>Bachelor of Science in Information Technology</h3>
-                    <h4>Southland College</h4>
-                    <p>
-                        Completed the four-year BSIT program. Currently
-                        completing the remaining practicum/OJT documentation.
-                    </p>
-                </article>
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <span class="timeline-label">INTERNSHIP EXPERIENCE</span>
+
+                            <h3>Full-Stack QA Intern</h3>
+                            <h4>XULVAR · Remote</h4>
+
+                            <p>
+                                Worked with the Bacolod Event App project,
+                                exploring application workflows and testing
+                                its functionality. Checked for bugs and
+                                reported user interface issues to the
+                                frontend team.
+                            </p>
+
+                            <div class="tag-list">
+                                <span>Software Testing</span>
+                                <span>UI Testing</span>
+                                <span>Bug Reporting</span>
+                                <span>Web Application</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+                            <span class="timeline-label">EDUCATION</span>
+
+                            <h3>Bachelor of Science in Information Technology</h3>
+                            <h4>Southland College</h4>
+
+                            <p>
+                                Completed the academic program and currently
+                                addressing the remaining practicum/OJT
+                                documentation requirement.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
             </div>
         </section>
 
-        <section class="section section-alt" id="projects">
+        <!-- FEATURED PROJECTS -->
+        <section class="section" id="projects">
             <div class="container">
                 <div class="section-heading">
-                    <p class="eyebrow">SOME OF MY WORK</p>
+                    <p class="eyebrow">MY WORK</p>
                     <h2>Featured <span>Projects</span></h2>
+                    <p>Selected academic and internship projects.</p>
                 </div>
 
                 <div class="projects-grid">
-                    <article class="project-card">
-                        <img src="assets/projects/smartkiosk.png"
-                             alt="SmartKiosk project screenshot"
-                             onerror="this.style.display='none'">
 
-                        <div class="project-content">
-                            <p class="project-type">CAPSTONE PROJECT</p>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/projects/smartkiosk.png"
+                                 alt="SmartKiosk visitor registration system">
+                        </div>
+
+                        <div class="project-info">
+                            <span class="project-type">CAPSTONE PROJECT</span>
                             <h3>SmartKiosk</h3>
+
                             <p>
-                                A tablet-based visitor registration and navigation
-                                system developed for Southland College. Features
-                                visitor registration, QR codes, and indoor navigation.
+                                A tablet-based visitor registration and
+                                navigation system developed for Southland
+                                College. It includes visitor registration,
+                                QR-based features, and indoor navigation.
                             </p>
-                            <div class="tags">
+
+                            <div class="tag-list">
                                 <span>PHP</span>
                                 <span>MySQL</span>
                                 <span>JavaScript</span>
+                                <span>QR Code</span>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <img src="assets/projects/bacolod-event.png"
-                             alt="Bacolod Event App screenshot"
-                             onerror="this.style.display='none'">
+                        <div class="project-image">
+                            <img src="assets/projects/bacolod-event.png"
+                                 alt="Bacolod Event App project">
+                        </div>
 
-                        <div class="project-content">
-                            <p class="project-type">INTERNSHIP PROJECT</p>
+                        <div class="project-info">
+                            <span class="project-type">INTERNSHIP PROJECT</span>
                             <h3>Bacolod Event App</h3>
+
                             <p>
-                                An event application project where I contributed
-                                through application testing, functionality checking,
-                                and UI issue reporting during my QA internship.
+                                A web application project explored during my
+                                internship at XULVAR. My involvement focused
+                                on understanding application workflows,
+                                functionality testing, and reporting UI issues.
                             </p>
-                            <div class="tags">
+
+                            <div class="tag-list">
                                 <span>QA Testing</span>
-                                <span>Next.js</span>
-                                <span>Prisma</span>
+                                <span>UI Testing</span>
+                                <span>Bug Reporting</span>
                             </div>
                         </div>
                     </article>
+
                 </div>
             </div>
         </section>
 
-      <section class="section container" id="contact">
-    <div class="contact-content">
-        <p class="eyebrow">LET'S CONNECT</p>
-        <h2>Have a project or opportunity?</h2>
-        <p>
-            I'm always open to learning, collaboration, and new
-            opportunities in the technology industry.
-        </p>
+        <!-- UI/UX PROJECTS -->
+        <section class="section section-alt" id="uiux">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">DESIGN & CREATIVITY</p>
+                    <h2>UI/UX Design <span>Projects</span></h2>
+                    <p>
+                        Selected interface designs, layouts, and creative
+                        design explorations.
+                    </p>
+                </div>
 
-        <a href="mailto:grepiljohnt@gmail.com" class="btn btn-primary">
-            Get In Touch
-        </a>
+                <div class="uiux-grid">
 
-        <a href="assets/projects/resume.pdf" class="btn btn-primary" download>
-            Download CV
-        </a>
+                    <article class="uiux-card">
+                        <div class="uiux-image">
+                            <img src="assets/projects/uiux-project-1.png"
+                                 alt="UI/UX design project one">
+                        </div>
 
-        <p class="email">grepiljohnt@gmail.com</p>
-    </div>
-</section>
-</main>
+                        <div class="uiux-info">
+                            <span class="project-type">UI/UX DESIGN</span>
+                            <h3>Interface Design Concept 01</h3>
+                            <p>
+                                A user interface design concept focused on
+                                layout, visual consistency, and user-friendly
+                                navigation.
+                            </p>
+                        </div>
+                    </article>
 
+                    <article class="uiux-card">
+                        <div class="uiux-image">
+                            <img src="assets/projects/uiux-project-2.png"
+                                 alt="UI/UX design project two">
+                        </div>
+
+                        <div class="uiux-info">
+                            <span class="project-type">UI/UX DESIGN</span>
+                            <h3>Interface Design Concept 02</h3>
+                            <p>
+                                A design exploration highlighting visual
+                                hierarchy, organized content, and
+                                responsive interface ideas.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="section-note">
+                    Replace the sample UI/UX images and descriptions with
+                    your actual design projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES -->
+        <section class="section" id="certificates">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LEARNING & DEVELOPMENT</p>
+                    <h2>Seminars & <span>Certificates</span></h2>
+                    <p>
+                        Seminars and learning experiences that helped
+                        expand my technical knowledge.
+                    </p>
+                </div>
+
+                <div class="certificates-grid">
+
+                    <article class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="assets/certificates/google-devfest-2023.png"
+                                 alt="Google DevFest 2023 certificate">
+                        </div>
+
+                        <div class="certificate-info">
+                            <span class="project-type">SEMINAR / CERTIFICATE</span>
+                            <h3>Google DevFest 2023</h3>
+                            <p>
+                                A learning event covering technology,
+                                development, and Google-related tools.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="assets/certificates/google-devfest-2024.png"
+                                 alt="Google DevFest 2024 certificate">
+                        </div>
+
+                        <div class="certificate-info">
+                            <span class="project-type">SEMINAR / CERTIFICATE</span>
+                            <h3>Google DevFest 2024</h3>
+                            <p>
+                                A developer-focused event featuring
+                                technology insights and development topics.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Get In <span>Touch</span></h2>
+                    <p>
+                        I'm open to opportunities where I can contribute,
+                        learn, and grow professionally.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-card">
+                        <span class="contact-icon">✉️</span>
+                        <h3>Email</h3>
+                        <a href="mailto:grepiljohnt@gmail.com">
+                            grepiljohnt@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">💻</span>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/WEPS99"
+                           target="_blank" rel="noopener noreferrer">
+                            github.com/WEPS99
+                        </a>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">🔗</span>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/grepil-john-tabucon-465355220/"
+                           target="_blank" rel="noopener noreferrer">
+                            View LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-button">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=grepiljohnt@gmail.com"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
     <footer class="footer">
-        <p>© <span id="year"></span> Grepil John Tabucon. All rights reserved.</p>
-        <p>Designed & Built with HTML, CSS and JavaScript.</p>
+        <div class="container">
+            <p>
+                © <span id="year"></span> Grepil John Tabucon.
+                All Rights Reserved.
+            </p>
+            <p>Designed and developed with passion.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
-
