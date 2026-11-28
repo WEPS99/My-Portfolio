@@ -215,8 +215,10 @@ section {
 .hero-image {
     position: relative;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 18px;
 }
 
 .image-frame {
@@ -248,14 +250,15 @@ section {
 }
 
 .floating-card {
-    position: absolute;
-    bottom: 20px;
-    left: -15px;
+    position: relative;
+    bottom: auto;
+    left: auto;
     background: var(--card);
     border: 1px solid var(--border);
-    padding: 13px 18px;
+    padding: 13px 20px;
     border-radius: 10px;
     font-size: 12px;
+    white-space: nowrap;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
@@ -593,9 +596,11 @@ section {
     }
 
     .floating-card {
-        left: 50%;
-        transform: translateX(-50%);
-        white-space: nowrap;
+       position: relative;
+       left: auto;
+       bottom: auto;
+       transform: none;
+       white-space: nowrap;
     }
 
     .section,
