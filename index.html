@@ -9,9 +9,60 @@
     <title>Grepil John Tabucon | Full-Stack Developer</title>
 
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Technology Logos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- Updated Skill Logo Styling -->
+    <style>
+        .skill-logos {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-bottom: 20px;
+            min-height: 42px;
+        }
+
+        .skill-logos i {
+            font-size: 34px;
+            line-height: 1;
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover .skill-logos i {
+            transform: translateY(-4px);
+        }
+
+        .skill-symbol {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 9px;
+            color: #65a9ff;
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .skill-card:hover .skill-symbol {
+            border-color: #65a9ff;
+            background: rgba(101,169,255,0.08);
+            transform: translateY(-4px);
+            transition: 0.3s ease;
+        }
+
+        .skill-card .skill-logos i {
+            cursor: default;
+        }
+    </style>
 </head>
 
 <body>
@@ -182,44 +233,88 @@
 
                 <div class="skills-grid">
 
+                    <!-- FRONTEND -->
                     <article class="skill-card">
-                        <div class="skill-icon">🌐</div>
+                        <div class="skill-logos">
+                            <i class="devicon-html5-plain colored" title="HTML5"></i>
+                            <i class="devicon-css3-plain colored" title="CSS3"></i>
+                            <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                        </div>
+
                         <h3>Frontend Development</h3>
                         <p>HTML · CSS · JavaScript</p>
                     </article>
 
+                    <!-- BACKEND -->
                     <article class="skill-card">
-                        <div class="skill-icon">⚙️</div>
+                        <div class="skill-logos">
+                            <i class="devicon-php-plain colored" title="PHP"></i>
+                            <i class="devicon-laravel-original colored" title="Laravel"></i>
+                            <i class="devicon-mysql-original colored" title="MySQL"></i>
+                        </div>
+
                         <h3>Backend Development</h3>
                         <p>PHP · Laravel · MySQL</p>
                     </article>
 
+                    <!-- TOOLS -->
                     <article class="skill-card">
-                        <div class="skill-icon">🔧</div>
+                        <div class="skill-logos">
+                            <i class="devicon-git-plain colored" title="Git"></i>
+                            <i class="devicon-github-original" title="GitHub"></i>
+                            <i class="devicon-firebase-plain colored" title="Firebase"></i>
+                            <i class="devicon-figma-plain colored" title="Figma"></i>
+                            <i class="devicon-vscode-plain colored" title="Visual Studio Code"></i>
+                        </div>
+
                         <h3>Tools & Platforms</h3>
                         <p>Git · GitHub · Firebase · Figma · VS Code</p>
                     </article>
 
+                    <!-- QA -->
                     <article class="skill-card">
-                        <div class="skill-icon">🧪</div>
+                        <div class="skill-logos">
+                            <span class="skill-symbol" title="Testing">QA</span>
+                            <span class="skill-symbol" title="Bug Reporting">BUG</span>
+                            <span class="skill-symbol" title="User Interface">UI</span>
+                        </div>
+
                         <h3>Software Quality Assurance</h3>
                         <p>Functional Testing · Bug Reporting · UI Testing</p>
                     </article>
 
+                    <!-- HARDWARE -->
                     <article class="skill-card">
-                        <div class="skill-icon">🖥️</div>
+                        <div class="skill-logos">
+                            <span class="skill-symbol" title="Computer Hardware">PC</span>
+                            <span class="skill-symbol" title="Maintenance">FIX</span>
+                            <span class="skill-symbol" title="Software Installation">SYS</span>
+                        </div>
+
                         <h3>Hardware & Technical Support</h3>
                         <p>PC Troubleshooting · Hardware Maintenance · Software Installation</p>
                     </article>
 
+                    <!-- DATABASE -->
                     <article class="skill-card">
-                        <div class="skill-icon">🗄️</div>
+                        <div class="skill-logos">
+                            <i class="devicon-mysql-original colored" title="MySQL"></i>
+                            <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
+                            <i class="devicon-prisma-original" title="Prisma"></i>
+                        </div>
+
                         <h3>Database Management</h3>
                         <p>MySQL · PostgreSQL · Prisma</p>
                     </article>
 
+                    <!-- OFFICE -->
                     <article class="skill-card">
-                        <div class="skill-icon">📊</div>
+                        <div class="skill-logos">
+                            <span class="skill-symbol" title="Microsoft Word">W</span>
+                            <span class="skill-symbol" title="Microsoft Excel">X</span>
+                            <span class="skill-symbol" title="Microsoft PowerPoint">P</span>
+                        </div>
+
                         <h3>Office Productivity & Data Encoding</h3>
                         <p>
                             Microsoft Word · Excel · PowerPoint · Data Entry
